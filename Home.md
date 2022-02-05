@@ -4,4 +4,4 @@
 .
 .
 
-[Database Schema](wiki/database-schema)
+[Database Schema](wiki/Database Schema)
