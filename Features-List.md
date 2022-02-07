@@ -10,9 +10,9 @@
    * Users can view dive site locations if logged in from other users
    * User who created dive site location can edit/delete the post
 
-### 3. Users can add reviews 
+#### 3. Users can add reviews 
    * User can add comment to the dive site location
    * User can delete their own comment
 
-### 4. Search
+#### 4. Search
    * Users once logged in can search for by text 
