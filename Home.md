@@ -7,4 +7,4 @@ This is where SCUBA divers can come and find places to dive, review & rate them.
 
 
 
-## [Features List](wiki/Features List)
+## [Features List](wiki/Features-List)
